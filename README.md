@@ -100,7 +100,7 @@ A web application focused on surplus food management, with interfaces for food d
 
 ---
 
-## 🏆 GitHub Trophies
+<!-- ## 🏆 GitHub Trophies
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=santhosh8919&theme=tokyonight&no-frame=true&margin-w=8&row=1" />
@@ -114,7 +114,7 @@ A web application focused on surplus food management, with interfaces for food d
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=santhosh8919&theme=tokyo-night&hide_border=true" />
 </p>
 
----
+--- -->
 
 <p align="center">
   <i>"Building, learning, and improving — one commit at a time."</i>
