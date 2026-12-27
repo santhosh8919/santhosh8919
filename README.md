@@ -11,7 +11,18 @@
 - 🎯 Interested in Software Engineer and Full Stack Developer opportunities
 
 ---
+## 🧠 LeetCode Profile
 
+\<p align="center">   \<a href="[https://leetcode.com/u/Mudavath_Santhosh/](https://leetcode.com/u/Mudavath_Santhosh/)">     \<img src="[https://leetcard.jacoblin.cool/Mudavath_Santhosh?theme=dark&font=Baloo&ext=contest](https://leetcard.jacoblin.cool/Mudavath_Santhosh?theme=dark\&font=Baloo\&ext=contest)" alt="LeetCode Stats" />   \</a> \</p>
+
+- 🏅 **Contest Rating:** 1,879
+- ⚔️ **Contest Rank:** Knight
+- 💻 **Java Problems Solved:** 617
+- 🔥 **Maximum Streak:** 131 Days
+- 🏆 **Badges:** 19
+
+[Visit My LeetCode Profile](https://leetcode.com/u/Mudavath_Santhosh/)
+---
 ## 🌐 Connect With Me
 
 <p align="left">
