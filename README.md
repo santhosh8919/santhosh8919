@@ -99,7 +99,9 @@ A web application focused on surplus food management, with interfaces for food d
 </p>
 
 ---
+## 📈 Contribution Activity
 
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=santhosh8919&theme=tokyo-night&hide_border=true)
 <!-- ## 🏆 GitHub Trophies
 
 <p align="center">
