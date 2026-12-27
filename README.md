@@ -1,55 +1,115 @@
-# Hi there 👋 I'm Santhosh Mudavath
+# Hi 👋, I'm Santhosh Mudavath
 
-🚀 I'm currently building **Full Stack Web Applications** using React.js, Node.js, Express.js, and MongoDB  
-🌱 I'm learning **AI integration and automation workflows**  
-💡 Ask me about **AI, web dev, and competitive programming**  
+### Full Stack Developer | Java | React.js | Node.js | MongoDB
 
----
+I'm a Computer Science graduate passionate about building scalable web applications and solving real-world problems through technology.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/santhoshmudavath/)  
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/santhosh8919)  
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mudavathsanthosh883@gmail.com)
-
----
-
-## 💻 Tech Stack:
-![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=java&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+- 💻 Building full-stack applications using **React.js, Node.js, Express.js and MongoDB**
+- ☕ Practicing Data Structures and Algorithms using **Java**
+- 🧠 Solved **400+ coding problems** on LeetCode and GeeksforGeeks
+- 🌱 Exploring AI integration and automation workflows
+- 🎯 Looking for opportunities as a **Software Developer / Full Stack Developer**
 
 ---
 
-## 🔧 Projects
-
-- [Hope-I – AI Mental Health Platform](https://github.com/santhosh8919/Hope-i) | [Live Demo](https://hope-i-bot-1.onrender.com)  
-- [HungerHelp – Food Management System](https://github.com/santhosh8919/HungerHelp) | [Live Demo](https://surplus-food-management-client.onrender.com)  
-
----
-
-## 📊 GitHub Stats
-
-### GitHub Stats
-
-![Santhosh's GitHub Stats](https://github-readme-stats-otn4855dy.vercel.app/api?username=santhosh8919&show_icons=true&theme=tokyonight)
+## 🌐 Connect With Me
 
 
----
 
-## 🏆 GitHub Trophies
+
 
 
 
 ---
 
-## 💬 Random Dev Quote
+## 💻 Technical Skills
 
-> “Anybody who comes to you and says he has a perfect language is either naive or a salesman.”  
-> – Bjarne Stroustrup
+**Programming Languages**
+
+
+
+
+\
+
+
+**Frontend Development**
+
+
+
+\
+
+
+**Backend & Database**
+
+
+
+\
+
+
+**Tools & Platforms**
+
+
+
+\
+
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Hope-I – AI Mental Wellness Platform
+
+A full-stack mental wellness application featuring:
+
+- JWT-based authentication
+- AI chatbot for mental wellness guidance
+- Doctor appointment booking
+- Real-time user-doctor messaging using Socket.IO
+- Role-based dashboards
+
+**Tech:** React.js, Node.js, Express.js, MongoDB, Socket.IO
+
+\
+
+
+### 2. HungerHelp – Surplus Food Management System
+
+A web application connecting food donors and receivers to support surplus food management.
+
+**Tech:** React.js, Node.js, Express.js, MongoDB
+
+\
+
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=santhosh8919&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=santhosh8919\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=santhosh8919&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=santhosh8919\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=santhosh8919&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=santhosh8919\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=santhosh8919&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=santhosh8919\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" />
+\</p>
+
+---
+
+## 📈 Contribution Activity
+
+
+
+---
+
+\<p align="center">   \<b>💡 "Great software is built by solving real problems, one line of code at a time."\</b> \</p>
+
+\<p align="center">   ⭐ Thanks for visiting my profile! Feel free to explore my repositories. \</p>
